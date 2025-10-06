@@ -1,0 +1,11 @@
+com\cinemagenta\view\MainFrame.class
+com\cinemagenta\controller\AppController.class
+com\cinemagenta\app\Main.class
+com\cinemagenta\model\Genero.class
+com\cinemagenta\controller\PeliculaController.class
+com\cinemagenta\dao\DatabaseConnection.class
+com\cinemagenta\dao\PeliculaDAO.class
+com\cinemagenta\dao\PeliculaJdbcDAO.class
+com\cinemagenta\view\PeliculaTableModel.class
+com\cinemagenta\model\Pelicula.class
+com\cinemagenta\view\PeliculaFormDialog.class
